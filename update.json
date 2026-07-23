@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "requires": "5.8",
+  "requires_php": "7.4",
+  "tested": "6.8",
+  "changelog": "<h4>1.0.0</h4><ul><li>Initial public release.</li></ul>"
+}

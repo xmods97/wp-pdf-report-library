@@ -1,0 +1,164 @@
+.pdf-report-library {
+    --pdf-library-accent: #d4a537;
+    --pdf-library-dark: #25292d;
+    --pdf-library-line: #e4e6e8;
+    display: grid;
+    gap: 14px;
+}
+
+.pdf-report-library__year {
+    border: 1px solid var(--pdf-library-line);
+    border-radius: 6px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.pdf-report-library__year-button {
+    appearance: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px 24px;
+    border: 0;
+    background: var(--pdf-library-dark);
+    color: #fff;
+    cursor: pointer;
+    font: inherit;
+    font-size: 28px;
+    font-weight: 700;
+    text-align: left;
+}
+
+.pdf-report-library__year-button:hover,
+.pdf-report-library__year-button:focus-visible {
+    background: #343a40;
+}
+
+.pdf-report-library__chevron {
+    width: 12px;
+    height: 12px;
+    border-right: 2px solid var(--pdf-library-accent);
+    border-bottom: 2px solid var(--pdf-library-accent);
+    transform: rotate(45deg);
+    transition: transform .2s ease;
+}
+
+.pdf-report-library__year.is-open .pdf-report-library__chevron {
+    transform: rotate(225deg);
+}
+
+.pdf-report-library__year-panel {
+    padding: 8px 24px;
+}
+
+.pdf-report-library__report {
+    padding: 22px 0;
+    border-bottom: 1px solid var(--pdf-library-line);
+}
+
+.pdf-report-library__report:last-child {
+    border-bottom: 0;
+}
+
+.pdf-report-library__title {
+    margin: 0 0 16px;
+    color: var(--pdf-library-dark);
+    font-size: 22px;
+    line-height: 1.35;
+}
+
+.pdf-report-library__files {
+    display: grid;
+    gap: 12px;
+}
+
+.pdf-report-library__file {
+    padding: 14px;
+    border-radius: 4px;
+    background: #f6f7f8;
+}
+
+.pdf-report-library__file-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.pdf-report-library__file-name {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    font-weight: 600;
+}
+
+.pdf-report-library__actions {
+    display: flex;
+    flex: 0 0 auto;
+    gap: 8px;
+}
+
+.pdf-report-library__view,
+.pdf-report-library__download,
+.pdf-report-library__post-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 8px 14px;
+    border: 1px solid var(--pdf-library-accent);
+    border-radius: 3px;
+    background: var(--pdf-library-accent);
+    color: #171717 !important;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none !important;
+}
+
+.pdf-report-library__download {
+    background: transparent;
+}
+
+.pdf-report-library__view:hover,
+.pdf-report-library__view:focus-visible,
+.pdf-report-library__download:hover,
+.pdf-report-library__download:focus-visible {
+    filter: brightness(.94);
+}
+
+.pdf-report-library__viewer {
+    margin-top: 14px;
+}
+
+.pdf-report-library__viewer object {
+    display: block;
+    width: 100%;
+    height: min(75vh, 850px);
+    min-height: 520px;
+    border: 1px solid var(--pdf-library-line);
+    background: #fff;
+}
+
+@media (max-width: 767px) {
+    .pdf-report-library__year-button {
+        padding: 16px 18px;
+        font-size: 23px;
+    }
+
+    .pdf-report-library__year-panel {
+        padding: 4px 16px;
+    }
+
+    .pdf-report-library__file-row,
+    .pdf-report-library__actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .pdf-report-library__viewer object {
+        height: 70vh;
+        min-height: 420px;
+    }
+}
